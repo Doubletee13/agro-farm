@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: 'Playfair Display', serif;
+  --font-poppins: 'Poppins', sans-serif;
+
+  --color-agro-green: #1a5c2a;
+  --color-agro-green-mid: #2d7a3a;
+  --color-agro-yellow: #f5c800;
+  --color-agro-orange: #e8880a;
+  --color-agro-peach: #ffd29a;
+  --color-agro-bg: #e8f0e9;
+  --color-agro-olive: #8a7d2a;
+  --color-agro-sage: #8aab7a;
+  --color-agro-sage-bg: #a8c49a;
+  --color-agro-green-btn: #3aaa3a;
+
+  --animate-pop-in: pop-in 0.9s 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+  --animate-fade-up: fade-up 0.9s 0.3s ease both;
+  --animate-fade-up-delay: fade-up 0.9s 0.5s ease both;
+  --animate-fade-up-delay-2: fade-up 0.9s 0.7s ease both;
+  --animate-fade-down: fade-down 0.9s 0.3s ease both;
+  --animate-fade-up-d1: fade-up 0.6s 0.1s ease both;
+  --animate-fade-up-d2: fade-up 0.6s 0.2s ease both;
+  --animate-fade-up-d3: fade-up 0.6s 0.3s ease both;
+  --animate-fade-up-d4: fade-up 0.6s 0.52s ease both;
+  --animate-fade-in: fade-in 0.6s ease both;
+  --animate-pop-in-bounce: pop-in-bounce 0.7s 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+}
+
+@keyframes pop-in {
+  0% { opacity: 0; transform: scale(0.7); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fade-up {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-down {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes pop-in-bounce {
+  0% { opacity: 0; transform: scale(0.5); }
+  70% { transform: scale(1.1); }
+  100% { opacity: 1; transform: scale(1); }
+}
